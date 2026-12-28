@@ -1,0 +1,26 @@
+{
+  "app": {
+    "name": "LAB Manager"
+  },
+  "home": {
+    "title": "Bosh sahifa",
+    "apiStatus": "Server holati",
+    "apiChecking": "Tekshirilmoqda…",
+    "apiOk": "Server ishlayapti",
+    "apiDown": "Server bilan aloqa yo'q"
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "back": "Bosh sahifaga qaytish"
+  },
+  "error": {
+    "title": "Xatolik yuz berdi",
+    "retry": "Qayta urinish"
+  },
+  "pwa": {
+    "updateAvailable": "Ilovaning yangi versiyasi mavjud.",
+    "offlineReady": "Ilova oflayn ishlashga tayyor.",
+    "reload": "Yangilash",
+    "close": "Yopish"
+  }
+}

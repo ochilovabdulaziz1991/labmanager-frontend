@@ -1,0 +1,22 @@
+/* Colour tokens carried over from legacy static/style.css (:root). Change colours here only. */
+:root {
+  --brand: #1f3a5f; /* asosiy rang (yon panel, sarlavhalar) */
+  --brand-2: #3b82c4; /* tugmalar, havolalar */
+  --accent: #8fd3ff; /* urg'u rangi */
+  --bg: #f3f6f8;
+  --card: #ffffff;
+  --text: #1c2b33;
+  --muted: #6b7c86;
+  --line: #dfe6ea;
+  --good: #1e8a4c;
+  --good-bg: #e3f5ea;
+  --warn: #9a6b00;
+  --warn-bg: #fff4d1;
+  --bad: #b3261e;
+  --bad-bg: #fde5e3;
+  --in: #1e8a4c;
+  --out: #c2452d;
+  --work: #3b82c4;
+  --net: #6fb8ff;
+  --radius: 12px;
+}

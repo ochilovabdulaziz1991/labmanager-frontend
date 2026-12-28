@@ -1,0 +1,39 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Lab Manager API",
+    "version": "1.0.0",
+    "description": "Placeholder snapshot until the Django backend exists. Replace with `npm run api:pull`."
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "operationId": "health",
+        "summary": "Health",
+        "tags": ["system"],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HealthOut" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HealthOut": {
+        "title": "HealthOut",
+        "type": "object",
+        "properties": {
+          "status": { "title": "Status", "type": "string" }
+        },
+        "required": ["status"]
+      }
+    }
+  }
+}
